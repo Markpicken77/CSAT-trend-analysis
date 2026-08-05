@@ -5,12 +5,12 @@ online manufacturing marketplace, investigating why CSAT moves the way it
 does over time and what's actually driving it.
 
 **The business question:** Is customer satisfaction declining, holding
-steady, or improving — and if it's changing, why?
+steady, or improving, and if it's changing, why?
 
 This project is modeled on the type of support operation I worked in for
 three years at a 3D-printing marketplace (email/chat support, manufacturing
 partner onboarding, process improvement, and CSAT tracking). The dataset
-here is **synthetic** — generated in this repo, not real customer data — but
+here is **synthetic**, generated in this repo, not real customer data, but
 built with deliberate, realistic patterns so the analysis surfaces genuine
 signal rather than noise.
 
@@ -68,9 +68,9 @@ jupyter notebook notebooks/csat_trend_analysis.ipynb
 The dataset is generated with `numpy`'s random number generator using a fixed
 seed for reproducibility. It deliberately encodes:
 
-- **Seasonal volume/CSAT effects** — a Nov-Dec order surge that strains
+- **Seasonal volume/CSAT effects** - a Nov-Dec order surge that strains
   response times and lowers satisfaction.
-- **A simulated process change** — a direct customer-manufacturer messaging
+- **A simulated process change** - a direct customer-manufacturer messaging
   feature launched 2025-07-01 that reduces response time and raises CSAT
   specifically for "Shipping / Production Status" tickets, mirroring a real
   improvement I helped identify and scope at my previous role.
